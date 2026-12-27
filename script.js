@@ -32,3 +32,31 @@ function displayMods(list) {
 }
 
 displayMods(mods);
+const currentVersion = "1.0.0";
+const updateBtn = document.getElementById("updateBtn");
+const updateMessage = document.getElementById("updateMessage");
+
+updateBtn.addEventListener("click", async () => {
+    try {
+        const response = await fetch("version.json?t=" + Date.now());
+
+        if (!response.ok) {
+            throw new Error("Update check failed");
+        }
+
+        const data = await response.json();
+if (data.version !== currentVersion) {
+    updateMessage.textContent = "يوجد تحديث جديد!";
+} else {
+    updateMessage.textContent = "أنت تستخدم أحدث إصدار!";
+}
+        updateMessage.textContent =
+            "الإصدار الحالي: " + data.version;
+
+        updateMessage.textContent =
+    "أنت تستخدم أحدث إصدار: " + data.version
+    } catch (error) {
+        updateMessage.textContent =
+            "تعذر التحقق من التحديث. حاول لاحقاً.";
+    }
+});
