@@ -1,0 +1,211 @@
+/* إعدادات الموقع */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10131c;
+    color: white;
+    line-height: 1.7;
+}
+
+/* رأس الموقع */
+header {
+    background: #171d2b;
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 3px solid #36d17c;
+}
+
+header h1 {
+    color: #36d17c;
+    font-size: 35px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+/* القائمة */
+nav {
+    background: #20283a;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #36d17c;
+}
+
+/* الواجهة الرئيسية */
+.hero {
+    text-align: center;
+    padding: 80px 15px;
+    background: linear-gradient(135deg, #172b29, #10131c);
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #36d17c;
+    color: #10131c;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* الأقسام */
+main section:not(.hero) {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+main section h2 {
+    color: #36d17c;
+    margin-bottom: 20px;
+}
+
+/* نهاية الموقع */
+footer {
+    background: #171d2b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* الهواتف */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+#mods-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.mod-card {
+    background: #20283a;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #344158;
+}
+
+.mod-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.mod-card h3 {
+    color: #36d17c;
+    margin-bottom: 8px;
+}
+
+.mod-card p {
+    color: #cbd5e1;
+    margin-bottom: 8px;
+}
+
+.mod-card button {
+    background: #36d17c;
+    color: #10131c;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.download-btn {
+    display: inline-block;
+    background: #36d17c;
+    color: #10131c;
+    text-decoration: none;
+    padding: 11px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #20a85c;
+    transform: scale(1.05);
+}
+.subscribe-btn {
+    display: inline-block;
+    background: #ff0000;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 20px;
+}
+
+.subscribe-btn:hover {
+    background: #cc0000;
+}
+.mod-card {
+    background: #26364f;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 20px;
+    color: white;
+    max-width: 350px;
+}
+
+.mod-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.mod-info {
+    padding: 10px;
+}
+
+.download-btn {
+    display: inline-block;
+    background: #16a34a;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
