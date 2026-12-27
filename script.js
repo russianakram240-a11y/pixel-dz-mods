@@ -22,7 +22,7 @@ function displayMods(list) {
                     <h2>${mod.name}</h2>
                     <p>${mod.description}</p>
                     <p>${mod.version}</p>
-                    <a href="${mod.download}" download class="download-btn">
+                    <a href="#" onclick="document.getElementById('subscribeBox').style.display='block'; return false;" class="download-btn">
                         Download
                     </a>
                 </div>

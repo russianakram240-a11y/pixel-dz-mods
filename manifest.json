@@ -1,0 +1,13 @@
+{
+  "name": "PIXEL DZ MODS",
+  "short_name": "PIXEL DZ",
+  "description": "Minecraft Mods by PIXEL DZ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "lang": "ar",
+  "dir": "rtl"
+}
