@@ -5,7 +5,7 @@
         description: "مود القرويين باللغة العربية لماينكرافت.",
         version: "Bedrock",
         image: "file:///C:/Users/Acer/Desktop/pixel-dz-mods/image/villagers.jpg", 
-        download: "mods/Arabic-mods.msaddon"
+        download: "mods/arabic-mod.msaddon"
     }
 ];
 
