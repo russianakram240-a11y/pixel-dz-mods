@@ -60,3 +60,29 @@ if (data.version !== currentVersion) {
             "تعذر التحقق من التحديث. حاول لاحقاً.";
     }
 });
+let installPrompt;
+
+const installBtn = document.getElementById("installBtn");
+
+window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    installPrompt = e;
+    installBtn.hidden = false;
+});
+
+installBtn.addEventListener("click", async () => {
+    if (!installPrompt) return;
+
+    installPrompt.prompt();
+    await installPrompt.userChoice;
+
+    installPrompt = null;
+    installBtn.hidden = true;
+});
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(() => console.log("PIXEL DZ MODS Ready!"))
+            .catch(error => console.error(error));
+    });
+}
